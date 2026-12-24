@@ -2,7 +2,7 @@
 
 <h1 align="center">Zelo Workspace</h1>
 <p align="center">专注当下，看见积累。</p>
-<p align="center"><a href="https://zelo-workspace.a451759609z.chatgpt.site/">打开网页版</a>　·　<a href="https://github.com/Zelosopher/Zelo/releases/tag/v1.0.0-beta.7">下载 1.0.0 Beta 7</a>　·　<a href="https://zelo-workspace.a451759609z.chatgpt.site/#guide">使用指南</a>　·　<a href="https://github.com/Zelosopher/Zelo/issues">反馈问题</a></p>
+<p align="center"><a href="https://zelo-workspace.a451759609z.chatgpt.site/">打开网页版</a>　·　<a href="https://github.com/Zelosopher/Zelo/releases/tag/v1.0.0-beta.8">下载 1.0.0 Beta 8</a>　·　<a href="https://zelo-workspace.a451759609z.chatgpt.site/#guide">使用指南</a>　·　<a href="https://github.com/Zelosopher/Zelo/issues">反馈问题</a></p>
 
 ![今日计划与专注计时器，使用示例数据](assets/today-light-1280.webp)
 
@@ -13,8 +13,8 @@ Zelo 是一个个人工作台。你可以用它计划工作、专注学习，也
 | 平台 | 入口 | 使用方式 |
 | --- | --- | --- |
 | Web | [Zelo Workspace](https://zelo-workspace.a451759609z.chatgpt.site/) | 用 ChatGPT 登录，按账户保存记录 |
-| Windows 10 / 11 x64 | [EXE 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.7/Zelo-Workspace-Setup-1.0.0-beta.7.exe) | 当前用户安装，支持离线使用 |
-| Android 10 及以上 | [APK 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.7/Zelo-Workspace-1.0.0-beta.7.apk) | 独立签名，支持离线使用 |
+| Windows 10 / 11 x64 | [EXE 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.8/Zelo-Workspace-Setup-1.0.0-beta.8.exe) | 当前用户安装，支持离线使用 |
+| Android 10 及以上 | [APK 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.8/Zelo-Workspace-1.0.0-beta.8.apk) | 独立签名，支持离线使用 |
 
 [全部发行版与 SHA-256 校验值](https://github.com/Zelosopher/Zelo/releases) · [更新日志](CHANGELOG.md) · [后续计划](ROADMAP.md)
 
