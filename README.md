@@ -2,7 +2,7 @@
 
 <h1 align="center">Zelo Workspace</h1>
 <p align="center">专注当下，看见积累。</p>
-<p align="center"><a href="https://zelo-workspace.a451759609z.chatgpt.site/">打开网页版</a>　·　<a href="https://github.com/Zelosopher/Zelo/releases/tag/v1.0.0-beta.8">下载 1.0.0 Beta 8</a>　·　<a href="https://zelo-workspace.a451759609z.chatgpt.site/#guide">使用指南</a>　·　<a href="https://github.com/Zelosopher/Zelo/issues">反馈问题</a></p>
+<p align="center"><a href="https://zelo-workspace.a451759609z.chatgpt.site/">打开网页版</a>　·　<a href="https://github.com/Zelosopher/Zelo/releases/tag/v1.0.0-beta.9">下载 1.0.0 Beta 9</a>　·　<a href="https://zelo-workspace.a451759609z.chatgpt.site/#guide">使用指南</a>　·　<a href="https://github.com/Zelosopher/Zelo/issues">反馈问题</a></p>
 
 ![今日计划与专注计时器，使用示例数据](assets/today-light-1280.webp)
 
@@ -13,8 +13,8 @@ Zelo 是一个个人工作台。你可以用它计划工作、专注学习，也
 | 平台 | 入口 | 使用方式 |
 | --- | --- | --- |
 | Web | [Zelo Workspace](https://zelo-workspace.a451759609z.chatgpt.site/) | 用 ChatGPT 登录，按账户保存记录 |
-| Windows 10 / 11 x64 | [EXE 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.8/Zelo-Workspace-Setup-1.0.0-beta.8.exe) | 当前用户安装，支持离线使用 |
-| Android 10 及以上 | [APK 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.8/Zelo-Workspace-1.0.0-beta.8.apk) | 独立签名，支持离线使用 |
+| Windows 10 / 11 x64 | [EXE 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.9/Zelo-Workspace-Setup-1.0.0-beta.9.exe) | 当前用户安装，支持离线使用 |
+| Android 10 及以上 | [APK 安装包](https://github.com/Zelosopher/Zelo/releases/download/v1.0.0-beta.9/Zelo-Workspace-1.0.0-beta.9.apk) | 独立签名，支持离线使用 |
 
 [全部发行版与 SHA-256 校验值](https://github.com/Zelosopher/Zelo/releases) · [更新日志](CHANGELOG.md) · [后续计划](ROADMAP.md)
 
@@ -23,7 +23,7 @@ Zelo 是一个个人工作台。你可以用它计划工作、专注学习，也
 ## 从一天开始
 
 - **今日**　选一件事，直接开始或先做五分钟。计时结束后等你确认，再手动开始休息。
-- **项目和目标**　先写名称，再按需添加任务、阶段和下一步。重复事项在「习惯」里统一管理。
+- **项目和目标**　先写名称，再按需添加任务、阶段和下一步。重复规则可在任务编辑时设置，也可在「习惯」里集中管理。
 - **习惯和健康**　记录饮食、体重、训练、睡眠和每日状态。用七日均重对照摄入，手机使用时长手动填写。
 - **回顾与复盘**　按时间范围查看投入和变化，记录自己的想法。日复盘可以独立导出为 Markdown，保留 Obsidian 工作流。
 
